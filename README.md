@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good morning, I'm Brandi844
 
-<!--
-**Brandi844/Brandi844** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer · Learning something new every day
 
-Here are some ideas to get you started:
+Good morning, I'm an iOS developer. Building useful little tools. Mostly SQL & PostgreSQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**About me:** Graphics programmer · C.
+
+**Things I'm into:** CSS, databases and distributed systems
+
+**Things I build with:** Zig, SQL & PostgreSQL, Python & Django, TypeScript & Next.js, TypeScript & React, C, Perl
+
+**Right now:** Learning Bash and Elixir; Exploring automation; Building a bot for personal use.
+
+Thanks for reading — feel free to look around.
